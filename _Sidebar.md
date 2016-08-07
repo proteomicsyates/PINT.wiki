@@ -1,4 +1,4 @@
-* [[About PInt|About Pint]] 
+* [[Home|About Pint]] 
 * How to upload data in PInt
 * How to query data in PInt
 * Which annotations are automatically imported?

@@ -13,3 +13,7 @@ Once you have the web application server installed and running you can copy the 
 But first, you need to install the mySQL database that PINT where PINT is going to store the data.  
 
 ## Install PINT database
+PINT database is tested in a mySQL database server, but it could work on any other database system.  
+MySQL can be downloaded and installed for free (in case of the community edition) in your server from [here](https://dev.mysql.com/downloads/mysql/)
+
+Then, you need to create the database in the server. To do that, download this SQL script file [pint_DB_structure_v1.0.sql](https://raw.githubusercontent.com/proteomicsyates/PINT/master/pint.mysql/pint_DB_structure_v1.0.sql) and running. It will create the database in your server.  

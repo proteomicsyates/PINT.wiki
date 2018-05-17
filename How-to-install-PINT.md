@@ -1,6 +1,6 @@
-* How to download PINT
+* [Download PINT]()
 * [Deploy PINT in a web application server](How-to-install-PINT#deploy-pint-in-a-web-application-server)
-* Install PINT database
+* [Install PINT database](How-to-install-PINT#install-pint-database)
 
 ## Download PINT
 Go to [http://sealion.scripps.edu/PINT](http://sealion.scripps.edu/PINT) to get the latest version of the war file _pint.war_

@@ -1,5 +1,5 @@
 * How to download PINT
-* Deploy PINT in a web application server
+* [Deploy PINT in a web application server](How-to-install-PINT$deploy-pint-in-a-web-application-server)
 * Install PINT database
 
 ## Download PINT

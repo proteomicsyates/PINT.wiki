@@ -1,3 +1,3 @@
-### Welcome to the pint wiki!
+# Welcome to the PINT wiki!
 
-This page will be updated in the future.
+## How to install PINT

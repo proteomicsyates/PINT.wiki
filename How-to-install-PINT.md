@@ -1,4 +1,4 @@
-* [Download PINT]()
+* [Download PINT](How-to-install-PINT#download-pint)
 * [Deploy PINT in a web application server](How-to-install-PINT#deploy-pint-in-a-web-application-server)
 * [Install PINT database](How-to-install-PINT#install-pint-database)
 

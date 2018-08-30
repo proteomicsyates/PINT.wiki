@@ -17,5 +17,9 @@ PINT database is tested in a mySQL database server, but it could work on any oth
 MySQL can be downloaded and installed for free (in case of the community edition) in your server from [here](https://dev.mysql.com/downloads/mysql/). 
 Using Windows, you can download the Windows-specific installer [here](https://dev.mysql.com/downloads/windows/installer/) which will provide a wizard for its installation. During its installation in Windows it is possible that you need to install some third party resources needed such as _Microsoft .NET Framework 4.5_ and _Visual C++ Redistributable for Visual Studio 2015_. Just follow the instructions and install them all.
 Once the installation is finished, you will be able to configure the server specifying the following parameters:
-* port
-Then, you need to create the database in the server. To do that, download this SQL script file [pint_DB_structure_v1.0.sql](https://raw.githubusercontent.com/proteomicsyates/PINT/master/pint.mysql/pint_DB_structure_v1.0.sql) and running. It will create the database in your server.  
+* port  
+Then, you need to create the database in the server. To do that, download this SQL script file:  
+ * [pint_DB_structure_v1.1.sql](https://raw.githubusercontent.com/proteomicsyates/PINT/master/pint.mysql/pint_DB_structure_v1.1.sql) and run it. It will create the database in your mysql server.  
+You can also explore the model of the database from the model file that can be opened from the MySQL Workbench:
+ * [model_v1.1.mwb](https://github.com/proteomicsyates/PINT/raw/master/pint.mysql/model_v1.1.mwb).  
+ 

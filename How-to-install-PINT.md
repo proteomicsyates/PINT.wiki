@@ -1,7 +1,7 @@
 * [Download PINT](How-to-install-PINT#download-pint)
 * [Deploy PINT in a web application server](How-to-install-PINT#deploy-pint-in-a-web-application-server)
 * [Install PINT database](How-to-install-PINT#install-pint-database)
-
+* [Configuration](How-to-install-PINT#configuration)
 ## Download PINT
 Go to [http://sealion.scripps.edu/PINT](http://sealion.scripps.edu/PINT) to get the latest version of the war file _pint.war_
 ## Deploy PINT in a web application server
@@ -48,6 +48,5 @@ From that dialog, you will be able to:
 These parameters will be stored in a file in the server (see next section):
 
 ## pint.properties file
-This file, is located at the PINT_HOME_PATH.
-You can edit this file in order to setup some parameters. 
-However, 
+This file, is located at the PINT_HOME_PATH and stores all configuration that is set in the configuration parameters.  
+You can edit this file if you have any problem with the web application.

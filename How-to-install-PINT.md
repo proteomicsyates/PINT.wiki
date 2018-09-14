@@ -27,3 +27,27 @@ Then, you need to create the database in the server. To do that, download this S
 You can also explore the model of the database from the model file that can be opened from the MySQL Workbench:
  * [model_v1.1.mwb](https://github.com/proteomicsyates/PINT/raw/master/pint.mysql/model_v1.1.mwb).  
  
+## configuration
+First thing you have to do it to edit the file *web.xml* in the server and set the property *PINT_HOME_PATH* to a folder in which all the information associated with PINT will be stored (not the database).  
+Example:
+```
+<context-param>
+		<param-name>PINT_HOME_PATH</param-name>
+		<param-value>/home/salvador/PInt</param-value>
+</context-param>
+```
+Then, you can launch your application server and access PINT at http://localhost/pint (by default).  
+When you first open PINT you will be asked for setting up a *MASTER PASSWORD*. This master password will be used for accessing to the PINT configuration dialog.  
+Then, at the home page, you can click on *Configuration* to acccess to the PINT configuration dialog, after entering the master password.  
+From that dialog, you will be able to:
+ * change the master password
+ * change or add the OMIM API key
+ * setup the database connection settings
+ * setup some other parameters such as the **project pre-loading** parameters.
+ * there is one parameter, the *PSM-centric* that is disabled by default. We don't recommend to activate this parameter in case you have big datasets unless you have a very powerfull server, since it will consume much more resources from it.
+These parameters will be stored in a file in the server (see next section):
+
+## pint.properties file
+This file, is located at the PINT_HOME_PATH.
+You can edit this file in order to setup some parameters. 
+However, 

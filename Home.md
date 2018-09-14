@@ -1,8 +1,8 @@
 # Welcome to the PINT wiki!
 
 ### [How to install PINT](How-to-install-PINT)
-### [How to upload data in PInt](How-to-import-data-into-PINT)
-### [How to query data in PInt](How-To-Query)
-### [Protein annotations in PINT](Annotations)
+### [How to import data in PINT](How-to-import-data-into-PINT)
+### [How to query](How-To-Query)
+### [Protein annotations in PINT](Protein Annotations in PINT)
 
 ### [About PINT](About-PINT)

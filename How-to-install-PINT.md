@@ -1,7 +1,7 @@
 * [Download PINT](How-to-install-PINT#download-pint)
 * [Deploy PINT in a web application server](How-to-install-PINT#deploy-pint-in-a-web-application-server)
 * [Install PINT database](How-to-install-PINT#install-pint-database)
-* [Configuration](How-to-install-PINT#configuration)
+* [PINT configuration](How-to-install-PINT#PINT-configuration)
 ## Download PINT
 Go to [http://sealion.scripps.edu/PINT](http://sealion.scripps.edu/PINT) to get the latest version of the war file _pint.war_
 ## Deploy PINT in a web application server
@@ -27,7 +27,7 @@ Then, you need to create the database in the server. To do that, download this S
 You can also explore the model of the database from the model file that can be opened from the MySQL Workbench:
  * [model_v1.1.mwb](https://github.com/proteomicsyates/PINT/raw/master/pint.mysql/model_v1.1.mwb).  
  
-## configuration
+## PINT configuration
 First thing you have to do it to edit the file *web.xml* in the server and set the property *PINT_HOME_PATH* to a folder in which all the information associated with PINT will be stored (not the database).  
 Example:
 ```

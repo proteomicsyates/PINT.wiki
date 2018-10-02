@@ -38,9 +38,16 @@ Example:
 </context-param>
 ```
 Then, you can launch your application server and access PINT at _http://localhost/pint_ (by default).  
-When you first open PINT you will be asked for setting up a *MASTER PASSWORD*. This master password will be used for accessing to the PINT configuration dialog.  
+When you first open PINT you will be asked for setting up a *MASTER PASSWORD* in the PINT basic configuration dialog:
+  
 ![PINT basic configuration](images/Picture1.png)  
-Then, at the home page, you can click on *Configuration* to acccess to the PINT configuration dialog, after entering the master password.  
+
+Once the master password is set, you will also have to setup other mandatory parameters for the database connection:
+ * Connection URL: the URL necessary to connect to the database. If the database server is the same as the application server, the URL probably look like: ***jdbc:mysql://localhost:3306/interactome_db*** . If the database is stored in a different server, the URL will look like: ***jdbc:mysql://server_IP:3306/interactome_db***
+ * Database connection user name: the user name of the user created when [setting up the database server](How-to-install-PINT#install-pint-database). It can be the root user or other additional one that you may have created.
+ * Database connection password: the password associated with the user.
+
+The master password will allow to access this configuration dialog at any time by clicking on *Configuration* to acccess to the PINT configuration dialog from the PINT home page, after entering the master password.  
 From that dialog, you will be able to:
  * change the master password
  * change or add the OMIM API key
@@ -51,4 +58,4 @@ These parameters will be stored in a file in the server (see next section):
 
 ## pint.properties file
 This file, is located at the PINT_HOME_PATH and stores all configuration that is set in the configuration parameters.  
-You can edit this file if you have any problem with the web application.
+You can edit this file if you have any problem with the web application configuration edition.

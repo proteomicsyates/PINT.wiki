@@ -2,7 +2,14 @@
  
 
 ## Import data into  PINT
-Go to [http://sealion.scripps.edu/PINT](http://sealion.scripps.edu/PINT) to get the latest version of the war file _pint.war_
+
+To import datasets into PINT, click on *Submit* button from the PINT home page.
+That will open a new dialog asking whether you want to start the import from a previously created import data configuration file or not:
+
+![Import dialog question](images/Picture2.png)
+
+If you click Yes, you will be able to use a XML file that was created previously in another dataset import session. When you are creating a dataset, all the information that you setup can be stored in a file that then can be used later to continue to add more information to the dataset or to modify it to use it as a template for importing other datasets. 
+
 ## Templates for importing data
 
 Here you have some templates you can use:

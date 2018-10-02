@@ -54,8 +54,10 @@ From that dialog, you will be able to:
  * setup the database connection settings
  * setup some other parameters such as the **project pre-loading** parameters.
  * there is one parameter, the *PSM-centric* that is disabled by default. We don't recommend to activate this parameter in case you have big datasets unless you have a very powerfull server, since it will consume much more resources from it.
-These parameters will be stored in a file in the server (see next section):
+These parameters will be stored in a file in the server ([see next section](How-to-install-PINT#pintproperties-file) ).
 
+Closing the configuration dialog will make PINT to reload automatically and new configuration will automatically take effect.  
+  
 ## pint.properties file
 This file, is located at the PINT_HOME_PATH and stores all configuration that is set in the configuration parameters.  
 You can edit this file if you have any problem with the web application configuration edition.

@@ -1,7 +1,8 @@
 * [Download PINT](How-to-install-PINT#download-pint)
 * [Deploy PINT in a web application server](How-to-install-PINT#deploy-pint-in-a-web-application-server)
 * [Install PINT database](How-to-install-PINT#install-pint-database)
-* [PINT configuration](How-to-install-PINT#PINT-configuration)
+* [PINT configuration](How-to-install-PINT#pint-configuration)
+* [PINT properties file](How-to-install-PINT#pintproperties-file)  
 ## Download PINT
 Go to [http://sealion.scripps.edu/PINT](http://sealion.scripps.edu/PINT) to get the latest version of the war file _pint.war_
 ## Deploy PINT in a web application server

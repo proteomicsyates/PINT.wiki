@@ -27,17 +27,17 @@ The items that you need to create in order to define a dataset are the ones here
  An experimental condition must have at least one identification set and may have multiple identification sets and quantification sets.  
  * **Sample(s)**: A sample that is associated to an experimental condition and that have some sample characteristics associated to it such as *sample origin*, *organism* or *label*.  
  So, for example, if you have a pooled sample, containing samples from different conditions labelled differently, so will have to create 2 sample items and 2 experimental condition items.
- * ***Ratio(s) between conditions***: Quantitative ratio associated to either proteins, peptides or PSMs, between two experimental conditions.
+ * **Ratio(s) between conditions**: Quantitative ratio associated to either proteins, peptides or PSMs, between two experimental conditions.
  This element will create a new tab in which you will have to specify which input files contain the ratio values, which MS runs are associated to it and any score or statistical value that may be associated to the ratio values.  
- * ***MS run(s)***: an MS run in which proteins, peptides and PSMs where detected.  
+ * **MS run(s)**: an MS run in which proteins, peptides and PSMs where detected.  
  This serves to avoid duplications of proteins, peptides and PSMs in certain cases. For example, if a pooled sample (2 PINT samples from 2 experimental conditions) was analyzed in a single MS run, the user will have to associate the input file containing the identified proteins and peptides with the same MS run in both experimental conditions.  
- * ***Input file(s)***: set of input files containing the proteins, peptides and/or PSMs as well as scores or other properties associated to them.  
+ * **Input file(s)**: set of input files containing the proteins, peptides and/or PSMs as well as scores or other properties associated to them.  
  You  could select the input files from your computer and upload them, or specify a secure remote server connection (SSH) and a path.
- * ***Server connection(s)***: a secure remote server connection (SSH) where input files may be located.
- * ***Sample origin(s)***: Tissue or cell line from which the sample was extracted from.  
- * ***Organism(s)***: Organism or taxonomy from which the sample was extracted from. 
+ * **Server connection(s)**: a secure remote server connection (SSH) where input files may be located.
+ * **Sample origin(s)**: Tissue or cell line from which the sample was extracted from.  
+ * **Organism(s)**: Organism or taxonomy from which the sample was extracted from. 
   Note that if the list of proteins of the dataset contains UniprotKB identifiers or identifiers that can be mapped to Uniprot, the Organism of the proteins will be automatically assigned from the information annotated in UniprotKB.  
- * ***Label(s)***: Label associated to a sample.
+ * **Label(s)**: Label associated to a sample.
  
 ## Templates for importing data
 

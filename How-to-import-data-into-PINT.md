@@ -20,10 +20,16 @@ The items that you need to create in order to define a dataset are the ones here
 
 ![Project items](images/Picture5.png)
 
- * ***Experimental conditions***:
+ * ***Experimental condition(s)***:
+ * ***Ratio(s) between conditions***:
+ * ***Sample(s)***:
+ * ***MS run(s)***:
+ * ***Input file(s)***:
+ * ***Server connection(s)***:
+ * ***Sample origin(s)***:
+ * ***Organism(s)***:
+ * ***Label(s)***:
  
-
-
 ## Templates for importing data
 
 By clicking on **Yes** on the dialog described above, you will be able to use a XML file as template for creating a new dataset. The template is simply a XML file in which all the experimental design is linked with the input files. It can be used to add more information to a dataset that wasn't submitted yet, or to create a new dataset by modifying some information (such as the input files) but using all the experimental design structure defined in a previous dataset submission.

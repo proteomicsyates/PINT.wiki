@@ -1,4 +1,5 @@
 * [Import data into PINT](How-to-import-data-into-PINT#import-data-into--pint)
+* [Example of creation of a simple dataset](How-to-import-data-into-PINT#example-of-creation-of-a-simple-dataset)
 * [Templates for importing data](How-to-import-data-into-PINT#templates-for-importing-data)
 
 ## Import data into  PINT
@@ -39,6 +40,10 @@ The items that you need to create in order to define a dataset are the ones here
   Note that if the list of proteins of the dataset contains UniprotKB identifiers or identifiers that can be mapped to Uniprot, the Organism of the proteins will be automatically assigned from the information annotated in UniprotKB.  
  * **Label(s)**: Label associated to a sample.
  
+## Example of creation of a simple dataset
+
+As an example, we are going to show the different steps you have to make in order to create a simple dataset. For this example, we are going to use a toy dataset contained in this ***FILE***.
+
 ## Templates for importing data
 
 By clicking on **Yes** on the dialog described above, you will be able to use a XML file as template for creating a new dataset. The template is simply a XML file in which all the experimental design is linked with the input files. It can be used to add more information to a dataset that wasn't submitted yet, or to create a new dataset by modifying some information (such as the input files) but using all the experimental design structure defined in a previous dataset submission.

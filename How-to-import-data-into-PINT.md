@@ -36,7 +36,7 @@ Here you have some templates you can use:
   * pep score 2
   * ratio
   * ratio score  
-  
+Here you can take a look to it. If you know a little bit about XML, you can notice how elements of the experimental design and columns from the excel file are referenced between them:     
  ```
  <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <pint_import_cfg importID="47">
@@ -131,8 +131,7 @@ Here you have some templates you can use:
         </experimental_design>
     </project>
 </pint_import_cfg>
- ``	`
-You can also open the file and see the references between elements if that helps.  
+```  
 
 We will post more examples, with screenshots soon (probably in October).
  

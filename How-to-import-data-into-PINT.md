@@ -36,6 +36,7 @@ Here you have some templates you can use:
   * pep score 2
   * ratio
   * ratio score  
+  
 Here you can take a look to it. If you know a little bit about XML, you can notice how elements of the experimental design and columns from the excel file are referenced between them:     
  ```
  <?xml version="1.0" encoding="UTF-8" standalone="yes"?>

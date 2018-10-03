@@ -12,7 +12,16 @@ If you click **Yes**, you will be able to use a XML file that was created previo
 When you are creating a dataset, all the information that you setup can be stored in a file that then can be used later to continue to add more information to the dataset or to modify it to use it as a template for importing other datasets.   
 Go to the [next section](How-to-import-data-into-PINT#templates-for-importing-data) to learn more about using these XML files.  
 
-If you click **No**, you can import a new dataset from scratch.  
+If you click **No**, you can import a new dataset from scratch.  You will see the following page in which at the left you will have to set the elements of your experimental design and at the right these elements will be editable:  
+
+![Edit experimental design](images/Picture4.png)  
+
+The items that you need to create in order to define a dataset are the ones here (explained below):
+
+![Project items](images/Picture5.png)
+
+ * ***Experimental conditions***:
+ 
 
 
 ## Templates for importing data

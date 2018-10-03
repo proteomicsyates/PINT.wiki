@@ -29,13 +29,13 @@ Here you have some templates you can use:
 
 [**template1.xml**](https://github.com/proteomicsyates/PINT/raw/master/project_cfg_templates/template1.xml)
  This template is the one you should use when you have a single Excel table with peptide level ratios. so that you will need the following columns in your table, in this order:
-  * acc
-  * description
-  * sequence
-  * pep score 1
-  * pep score 2
-  * ratio
-  * ratio score  
+  * acc (column A - sheet 1)
+  * description (column B - sheet 1)
+  * sequence (column C - sheet 1)
+  * pep score 1 (column D - sheet 1)
+  * pep score 2 (column E - sheet 1)
+  * ratio (column F - sheet 1)
+  * ratio score  (column G - sheet 1)
   
 Here you can take a look to it. If you know a little bit about XML, you can notice how elements of the experimental design and columns from the excel file are referenced between them:     
  ```

@@ -42,7 +42,7 @@ The items that you need to create in order to define a dataset are the ones here
  
 ## Example of creation of a simple dataset
 
-As an example, we are going to show the different steps you have to make in order to create a simple dataset. For this example, we are going to use a toy dataset contained in this ***[example input file](PME6_Prot1FDR.tsv)***.
+As an example, we are going to show the different steps you have to make in order to create a simple dataset. For this example, we are going to use a toy dataset contained in this **_[example input file](PME6_Prot1FDR.tsv)_**.
 
 ## Templates for importing data
 

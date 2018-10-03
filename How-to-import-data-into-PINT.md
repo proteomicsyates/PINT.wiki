@@ -21,8 +21,10 @@ The items that you need to create in order to define a dataset are the ones here
 ![Project items](images/Picture5.png)
 
  * ***Experimental condition(s)***: An experimental condition associated to a sample. 
- This element will create a new tab in which you will have to specify either identification sets or quantification sets (or both).
-  values, which MS runs are associated to it and any score or statistical value that may be associated to the ratio values.  
+ This element will create a new tab in which you will have to specify either identification sets or quantification sets (or both).  
+ An identification set will be a set of proteins, peptides and/or PSMs defined inside an experimental condition tab, read from a single input file and associated to a single MS run.
+ A quantification set will be created if you want to extract quantification measurements (not ratios) associated to proteins, peptides and/or PSMs. It is defined inside an experimental condition tab,  and read from a single input file and associated to a single MS run.
+ An experimental condition must have at least one identification set and may have multiple identification sets and quantification sets.  
  * ***Sample(s)***: A sample that is associated to an experimental condition and that have some sample characteristics associated to it such as *sample origin*, *organism* or *label*.  
  So, for example, if you have a pooled sample, containing samples from different conditions labelled differently, so will have to create 2 sample items and 2 experimental condition items.
  * ***Ratio(s) between conditions***: Quantitative ratio associated to either proteins, peptides or PSMs, between two experimental conditions.

@@ -27,7 +27,7 @@ If the file is valid, this will create all the project items representing the ex
 
 Here you have some templates you can use:
 
-[template1.xml](https://github.com/proteomicsyates/PINT/raw/master/project_cfg_templates/template1.xml)
+[**template1.xml**](https://github.com/proteomicsyates/PINT/raw/master/project_cfg_templates/template1.xml)
  This template is the one you should use when you have a single Excel table with peptide level ratios. so that you will need the following columns in your table, in this order:
   * acc
   * description
@@ -35,7 +35,8 @@ Here you have some templates you can use:
   * pep score 1
   * pep score 2
   * ratio
-  * ratio score
-You can also open the file and see the references between elements if that helps.
+  * ratio score  
+You can also open the file and see the references between elements if that helps.  
+
 We will post more examples, with screenshots soon (probably in October).
  

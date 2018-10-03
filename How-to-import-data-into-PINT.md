@@ -36,6 +36,102 @@ Here you have some templates you can use:
   * pep score 2
   * ratio
   * ratio score  
+  
+ ```
+ <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<pint_import_cfg importID="47">
+    <fileSet>
+        <file id="Excel file with ratios" url="file:/Z:/share/Salva/data/PInt/data/47/Excel%20file%20with%20ratios/EXCEL/PME6_Prot1FDR.tsv" name="PME6_Prot1FDR.tsv">
+            <format>excel</format>
+            <sheets>
+                <sheet id="Excel file with ratios##sheet1">
+                    <column id="Excel file with ratios##sheet1##A" header="acc" number="false"/>
+                    <column id="Excel file with ratios##sheet1##B" header="description" number="false"/>
+                    <column id="Excel file with ratios##sheet1##C" header="sequence" number="false"/>
+                    <column id="Excel file with ratios##sheet1##D" header="pep score 1" number="false"/>
+                    <column id="Excel file with ratios##sheet1##E" header="pep score 2" number="false"/>
+                    <column id="Excel file with ratios##sheet1##F" header="ratio score" number="false"/>
+                    <column id="Excel file with ratios##sheet1##G" header="ratio" number="false"/>
+                </sheet>
+            </sheets>
+        </file>
+    </fileSet>
+    <project name="Excel_2cond_PeptideLvlRatios" release_date="2018-09-12-07:00" tag="template1">
+        <description>Project template for a excel file with peptides and peptide level ratios</description>
+        <experimental_conditions>
+            <experimental_condition id="Condition A" sampleRef="Sample A">
+                <description></description>
+                <identification_info>
+                    <excel_ident_info msRunRef="Run 1">
+                        <protein_accession groups="true" group_separator="," columnRef="Excel file with ratios##sheet1##A">
+                            <regexp>.*</regexp>
+                        </protein_accession>
+                        <protein_description groups="true" group_separator="," columnRef="Excel file with ratios##sheet1##B">
+                            <regexp>.*</regexp>
+                        </protein_description>
+                        <sequence columnRef="Excel file with ratios##sheet1##C"/>
+                        <psm_score score_name="Mascot:expectation value" score_type="Mascot expect value" columnRef="Excel file with ratios##sheet1##D"/>
+                        <psm_score score_name="Mascot:score" score_type="Mascot score" columnRef="Excel file with ratios##sheet1##E"/>
+                    </excel_ident_info>
+                </identification_info>
+            </experimental_condition>
+            <experimental_condition id="Condition B" sampleRef="Sample B">
+                <description></description>
+                <identification_info>
+                    <excel_ident_info msRunRef="Run 1">
+                        <protein_accession groups="true" group_separator="," columnRef="Excel file with ratios##sheet1##A">
+                            <regexp>.*</regexp>
+                        </protein_accession>
+                        <protein_description groups="true" group_separator="," columnRef="Excel file with ratios##sheet1##B">
+                            <regexp>.*</regexp>
+                        </protein_description>
+                        <sequence columnRef="Excel file with ratios##sheet1##C"/>
+                        <psm_score score_name="Mascot:score" score_type="Mascot:score" columnRef="Excel file with ratios##sheet1##E"/>
+                        <psm_score score_name="Mascot:expectation value" score_type="Mascot:expectation value" columnRef="Excel file with ratios##sheet1##D"/>
+                        <discard_decoys>Reverse</discard_decoys>
+                    </excel_ident_info>
+                </identification_info>
+            </experimental_condition>
+        </experimental_conditions>
+        <ratios>
+            <peptide_amount_ratios>
+                <excel_ratio name="Ratio 1" columnRef="Excel file with ratios##sheet1##G" msRunRef="Run 1">
+                    <numerator conditionRef="Condition A"/>
+                    <denominator conditionRef="Condition B"/>
+                    <ratio_score score_name="confidence score" score_type="probability" columnRef="Excel file with ratios##sheet1##F"/>
+                </excel_ratio>
+            </peptide_amount_ratios>
+        </ratios>
+        <msRuns>
+            <msRun id="Run 1" path="" date="2018-09-12-07:00"/>
+        </msRuns>
+        <experimental_design>
+            <sampleSet>
+                <sample id="Sample A" organismRef="Homo sapiens" tissueRef="cerebellar cortex" labelRef="LIGHT">
+                    <description></description>
+                </sample>
+                <sample id="Sample B" organismRef="Homo sapiens" tissueRef="cerebellar cortex" labelRef="HEAVY">
+                    <description></description>
+                </sample>
+            </sampleSet>
+            <organismSet>
+                <organism id="Homo sapiens">
+                    <description>9606</description>
+                </organism>
+            </organismSet>
+            <tissueSet>
+                <tissue id="cerebellar cortex">
+                    <description></description>
+                </tissue>
+            </tissueSet>
+            <labelSet>
+                <label id="LIGHT"/>
+                <label id="HEAVY"/>
+            </labelSet>
+        </experimental_design>
+    </project>
+</pint_import_cfg>
+ ``	`
 You can also open the file and see the references between elements if that helps.  
 
 We will post more examples, with screenshots soon (probably in October).

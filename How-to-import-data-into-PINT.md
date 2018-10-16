@@ -43,7 +43,9 @@ The items that you need to create in order to define a dataset are the ones here
 ## Example of creation of a simple dataset
 
 As an example, we are going to show the different steps you have to make in order to create a simple dataset. For this example, we are going to use a toy dataset contained in this **_[example Excel input file](PME6_Prot1FDR.xlsx)_**. This file contains two tables, one with information about 200 PSMs identified with MASCOT search engine and then other one with the peptide-level quantification.  
+  
 So, we are going to create a dataset with this file.  
+  
 First thing to do is to create the experimental design items as:
 
 

@@ -23,10 +23,10 @@ Once the installation is finished, you will be able to configure the server spec
 * password  
 
 Then, you need to create the database in the database server. To do that, download this SQL script file:  
- * [pint_DB_structure_v1.1.sql](https://raw.githubusercontent.com/proteomicsyates/PINT/master/pint.mysql/pint_DB_structure_v1.1.sql) and run it. It will create the database in your mysql server.  
+ * [pint_DB_structure_v1.2.sql](https://raw.githubusercontent.com/proteomicsyates/PINT/master/pint.mysql/pint_DB_structure_v1.2.sql) and run it. It will create the database in your mysql server.  
 
 You can also explore the model of the database from the model file that can be opened from the MySQL Workbench:
- * [model_v1.1.mwb](https://github.com/proteomicsyates/PINT/raw/master/pint.mysql/model_v1.1.mwb).  
+ * [model_v1.2.mwb](https://github.com/proteomicsyates/PINT/raw/master/pint.mysql/model_v1.2.mwb).  
  
 ## PINT configuration
 The last thing you have to do once PINT is deployed and the database is installed is to edit the file *web.xml* located at the web server application folder (_$tomcat\_folder/webapps_) and set the property *PINT_HOME_PATH* to a folder in which all the information associated with PINT will be stored (not the database).  

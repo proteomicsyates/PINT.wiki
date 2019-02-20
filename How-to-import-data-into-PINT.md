@@ -46,6 +46,12 @@ In this first step you will need to enter a short name, a name and a description
   Note that if the list of proteins of the dataset contains UniprotKB identifiers or identifiers that can be mapped to Uniprot, the Organism of the proteins will be automatically assigned from the information annotated in UniprotKB.  
  * **Label(s)**: Label associated to a sample.
  
+ 
+ 
+ 
+ --- 
+ # The information below this line is not updated 
+ 
 ## Example of creation of a simple dataset
 
 As an example, we are going to show the different steps you have to make in order to create a simple dataset. For this example, we are going to use a toy dataset contained in this **_[example Excel input file](PME6_Prot1FDR.xlsx)_**. This file contains two tables, one with information about 200 PSMs identified with MASCOT search engine and then other one with the peptide-level quantification.  

@@ -4,18 +4,24 @@
 
 ## Import data into  PINT
 
+### This webpage is being updated right now (from Feb-12 to Feb-22). We apologize if some information is not updated yet, but we are wodking on it.
+
 To import datasets into PINT, click on *Submit* button from the PINT home page.
-That will open a new dialog asking whether you want to start the import from a previously created import data configuration file or not:
+That will open the new re-designed import datset wizard
 
-![Import dialog question](images/Picture2.png)
+![Import dialog question](images/Picture6.png)
 
-If you click **Yes**, you will be able to use a XML file that was created previously in another dataset import session.  
-When you are creating a dataset, all the information that you setup can be stored in a file that then can be used later to continue to add more information to the dataset or to modify it to use it as a template for importing other datasets.   
+To start there is 2 options:
+ * you can just click on **Next>>** button on the bottom-right to start a new import dataset process from scratch, or 
+ * you can upload a previously saved import dataset progress file and continue a previous submission.
+ 
+After you enter the dataset name and description, you can download the progress of the import process by clicking on the button *save progress* on the top-right and download a file which you can use to continue the process later.  
+You can also use it as a template for next datasets you want to import in PINT.   
 Go to the [next section](How-to-import-data-into-PINT#templates-for-importing-data) to learn more about using these XML files.  
 
-If you click **No**, you can import a new dataset from scratch.  You will see the following page in which at the left you will have to set the elements of your experimental design and at the right these elements will be editable:  
+Then, in the left panel of the wizard you will see the steps that you will need to follow in order to import the dataset. The green arrow highlights the current wizard step. You can go forwards and backwards in any moment to modify each step in any time, unless an action is required by the wizard before you leave the current wizard step.
 
-![Edit experimental design](images/Picture4.png)  
+![Edit experimental design](images/Picture7.png)  
 
 The items that you need to create in order to define a dataset are the ones here (explained below):
 

@@ -23,10 +23,10 @@ Then, in the left panel of the wizard you will see the steps that you will need 
 
 ![Edit experimental design](images/Picture7.png)  
 
-The items that you need to create in order to define a dataset are the ones here (explained below):
-
-![Project items](images/Picture5.png)
-
+Here we are going to try to explain each of the steps that you have to follow. However, we have tried to include the necessary explanations in the web interfaze. Anyway, we are here to help you on this, and if you have any other suggestion, please let me know.
+* **How do you want to call this dataset?**
+In this first step you will need to enter a short name, a name and a description for the dataset. The short name will be the one that will appear in the list of datasets on the Browse page and it cannot be changed later since it will determine the direct link to the dataset.
+  
  * **Experimental condition(s)**: An experimental condition associated to a sample. 
  This element will create a new tab in which you will have to specify either identification sets or quantification sets (or both).  
  An identification set will be a set of proteins, peptides and/or PSMs defined inside an experimental condition tab, read from a single input file and associated to a single MS run.

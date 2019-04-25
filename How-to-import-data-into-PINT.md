@@ -1,19 +1,19 @@
 ﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 
- * [Import data into PINT](How-to-import-data-into-PINT#import-data-into--pint)
-1. [Introduction](How-to-import-data-into-PINT#Introduction)
-   * [How do you want to call this dataset](How-to-import-data-into-PINT#How-do-you-want-to-call-this-dataset)
-   * [Upload input files](How-to-import-data-into-PINT#Upload-input-files)
-   * [Sample organism(s)](How-to-import-data-into-PINT#Sample-organism(s))
-   * [Tissue/Cell line](How-to-import-data-into-PINT#Tissue/Cell-line)
-   * [Isobaric Label](How-to-import-data-into-PINT#Isobaric-Label)
-   * [Samples](How-to-import-data-into-PINT#Samples)
-   * [Experimental conditions(s)](How-to-import-data-into-PINT#Experimental-condition(s))
-   * [Experiment/Replicates](How-to-import-data-into-PINT#Experiment/Replicates)
-   * [Summary of elements](How-to-import-data-into-PINT#Summary-of-elements)
-   * [Input files](How-to-import-data-into-PINT#Input-files)
-   * [Experiment / Replicates map](How-to-import-data-into-PINT#Experiment-/-Replicates-map)
+ ## Import data into  PINT
+   * Introduction
+   * How do you want to call this dataset
+   * Upload input files
+   * Sample organism(s)
+   * Tissue/Cell line
+   * Isobaric Label
+   * Samples
+   * Experimental conditions(s)
+   * Experiment/Replicates
+   * Summary of elements
+   * Input files
+   * Experiment / Replicates map
 
-## Import data into  PINT
+
 
 To import datasets into PINT, click on *Submit* button from the PINT home page.
 That will open the new re-designed import dataset wizard

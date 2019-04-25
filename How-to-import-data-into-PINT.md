@@ -1,6 +1,6 @@
 ﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿﻿ 
  * [Import data into PINT](How-to-import-data-into-PINT#import-data-into--pint)
-   * [Introduction](How-to-import-data-into-PINT#Introduction)
+1. [Introduction](How-to-import-data-into-PINT#Introduction)
    * [How do you want to call this dataset](How-to-import-data-into-PINT#How-do-you-want-to-call-this-dataset)
    * [Upload input files](How-to-import-data-into-PINT#Upload-input-files)
    * [Sample organism(s)](How-to-import-data-into-PINT#Sample-organism(s))

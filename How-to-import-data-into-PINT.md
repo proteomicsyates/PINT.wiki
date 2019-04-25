@@ -22,7 +22,7 @@ That will open the new re-designed import dataset wizard
 
 To start there is 2 options:
  * you can just click on **Next>>** button on the bottom-right to start a new import dataset process from scratch, or 
- * you can upload a previously saved import dataset progress file and continue a previous submission.
+ * you can upload a previously saved import dataset progress file and continue a previous submission. This file could also be one of the template dataset files available to download at the bottom.
  
 After you enter the dataset name and description, you can download the progress of the import process by clicking on the button *save progress* on the top-right and download a file which you can use to continue the process later.  
 You can also use it as a template for next datasets you want to import in PINT.   

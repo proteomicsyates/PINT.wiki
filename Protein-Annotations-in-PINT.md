@@ -34,3 +34,8 @@ Note that you can query as many accessions as you want at once. It will make mul
 This will download the XML formatted Uniprot entries (i.e. [P12345](https://www.uniprot.org/uniprot/P12345.xml)), and index it so that subsequent queries of the same accessions are retrieved fast.  
 Once the query has finished, you obtain a map in which the keys are the accessions of the proteins and the values are the uniprot `Entry` objects.  
 Note that in Uniprot proteins have multiple accession numbers pointing to the same entry. This query will do the same and for example, if you query the protein [P12345](https://www.uniprot.org/uniprot/P12345.xml), you will notice that it is also defined by the secondary accession [G1SKL2](https://www.uniprot.org/uniprot/G1SKL2.xml). The map recovered will have the keys "P12345" and "G1SKL2" pointing to the same `Entry` object.  
+
+Then, the object `Entry` is the one representing the XML structure of the Uniprot entries.  
+However, you have multiple useful static methods in the class `UniprotEntryUtil` that you will find very handy, such as:  
+![UniprotEntryUtil static methods](/images/UniprotEntryUtil.png)
+*  

@@ -39,4 +39,30 @@ Then, the object `Entry` is the one representing the XML structure of the Unipro
 However, you have multiple useful static methods in the class `UniprotEntryUtil` that you will find very handy, such as:  
   
 ![UniprotEntryUtil static methods](images/UniprotEntryUtil.png)
-*  
+
+As an example:
+### How to get the Function of a protein:
+```java
+// we have an Entry object retrieved using UniprotProteinLocalRetriever 
+final List<CommentType> commentsFunction = UniprotEntryUtil.getCommentsByType(entry, "Function");
+String commentsFunctionsString = parseTextInFunctionComments(commentsFunction);
+if ("".equals(commentsFunctionsString) || "N/A".equals(commentsFunctionsString)) {
+				// look into GO terms
+	final List<String> goProperties = UniprotEntryUtil.getGeneOntologyMolecularFunction(entry);
+	commentsFunctionsString = parseGOs(goProperties);
+}
+```
+### How to get the sequence of a protein:
+```java
+final String proteinSequence = UniprotEntryUtil.getProteinSequence(entry);
+```
+### How to get the subcellular localization annotation of a protein and information about possible transmembrane regions:
+```java
+final List<String> cellularLocations = UniprotEntryUtil.getCellularLocations(entry);
+final List<FeatureType> transmembraneRegions = entry.getFeature().stream()
+	.filter(feature -> "transmembrane region".equalsIgnoreCase(feature.getType()))
+	.collect(Collectors.toList());
+```
+
+			
+			

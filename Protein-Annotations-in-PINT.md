@@ -64,7 +64,7 @@ final List<FeatureType> transmembraneRegions = entry.getFeature().stream()
 	.collect(Collectors.toList());
 ```
 
-## OMIM retriever
+## OMIM (Online Mendelian Inheritance in Man) retriever:
 The same module has an object that can be used to easily retrieve information from OMIM:
 ```java
 // at OmimRetriever class:
@@ -72,3 +72,17 @@ public static Map<String, List<OmimEntry>> getAssociatedOmimEntries(String omimA
 ```
 Note that in order to this query to work you will need to register yourself to get a valid omimAPIKey at https://www.omim.org/api
 			
+## mapping between Uniprot accessions and Gene names:
+This module contains a class called `UniprotGeneMapping` which allows you to map any uniprot accession to gene name and the other way around.  
+It will automatically go to Uniprot and download the appropriate Uniprot ID mapping file, which is species-specific. Therefore you will need to specify the species (one or more) you want to query. See example:   
+```java
+final String[] ORGANISMS = { "Rat", "Mouse", "Human" };
+final boolean mapToGENESYNONIM = false;
+final boolean mapToENSEMBL = false;
+final boolean mapToGENENAME = true;
+UniprotGeneMapping geneMapping = UniprotGeneMapping.getInstance(new File(uniprotReleasesFolder), ORGANISMS, mapToENSEMBL,
+					mapToGENENAME, mapToGENESYNONIM);
+final Set<String> uniprotAccs = geneMapping.mapGeneToUniprotACC(geneName);
+Final Set<String> geneNames = geneMapping.mapUniprotACCToGene(acc);
+```
+ 

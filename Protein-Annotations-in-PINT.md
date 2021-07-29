@@ -64,5 +64,11 @@ final List<FeatureType> transmembraneRegions = entry.getFeature().stream()
 	.collect(Collectors.toList());
 ```
 
-			
+## OMIM retriever
+The same module has an object that can be used to easily retrieve information from OMIM:
+```java
+// at OmimRetriever class:
+public static Map<String, List<OmimEntry>> getAssociatedOmimEntries(String omimAPIKey, Collection<String> uniprotAccs)
+```
+Note that in order to this query to work you will need to register yourself to get a valid omimAPIKey at https://www.omim.org/api
 			

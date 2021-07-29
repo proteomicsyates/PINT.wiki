@@ -16,7 +16,7 @@ Other external resources that are linked:
 * [IntAct](https://www.ebi.ac.uk/intact/) database
 * [ComplexPortal](https://www.ebi.ac.uk/complexportal/)
 
-### How to use the pint.annotations module
+## How to use the pint.annotations module
 First, define where are you going to store the uniprot annotations in your computer:
 ```java
 final File uniprotReleasesFolder = new File("C:\\Users\\salvador\\Desktop\\uniprotKB");

@@ -37,5 +37,6 @@ Note that in Uniprot proteins have multiple accession numbers pointing to the sa
 
 Then, the object `Entry` is the one representing the XML structure of the Uniprot entries.  
 However, you have multiple useful static methods in the class `UniprotEntryUtil` that you will find very handy, such as:  
+  
 ![UniprotEntryUtil static methods](images/UniprotEntryUtil.png)
 *  

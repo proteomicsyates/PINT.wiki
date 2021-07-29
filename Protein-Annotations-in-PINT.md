@@ -72,7 +72,7 @@ public static Map<String, List<OmimEntry>> getAssociatedOmimEntries(String omimA
 ```
 Note that in order to this query to work you will need to register yourself to get a valid omimAPIKey at https://www.omim.org/api
 			
-## mapping between Uniprot accessions and Gene names:
+## Mapping between Uniprot accessions and Gene names:
 This module contains a class called `UniprotGeneMapping` which allows you to map any uniprot accession to gene name and the other way around.  
 It will automatically go to Uniprot and download the appropriate Uniprot ID mapping file, which is species-specific. Therefore you will need to specify the species (one or more) you want to query. See example:   
 ```java
